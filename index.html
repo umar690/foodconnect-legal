@@ -10,6 +10,7 @@
   header { border-bottom: 4px solid #E65100; margin-bottom: 24px; }
   h1 { color: #E65100; margin-bottom: 4px; }
   h2 { color: #BF360C; margin-top: 32px; font-size: 1.2rem; }
+  h3 { margin-top: 20px; font-size: 1rem; }
   table { border-collapse: collapse; width: 100%; font-size: .95rem; }
   th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
   th { background: #FFF3E0; }
@@ -20,14 +21,15 @@
 <body>
 <header>
   <h1>City Food Cart – Privacy Policy</h1>
-  <p class="muted">Effective date: 13 December 2026</p>
+  <p class="muted">Effective date: 26 December 2026</p>
 </header>
 
 <p>City Food Cart ("the app", "we") is a directory of restaurants, menus, deals and delivery riders in
 cities across Pakistan (Hasilpur, Bahawalpur, Lahore and other cities we add). You find a restaurant or
 rider and contact them yourself by phone call or WhatsApp. You can pick dishes into an order list, which
-the app turns into a WhatsApp message for you to send. The app does <strong>not</strong> take orders or
-payments, shows no ads and contains no analytics or tracking tools.</p>
+the app turns into a WhatsApp message for you to send. Restaurants that use the app also get a copy of your
+order in the app (section 3). The app does <strong>not</strong> take payments, shows no ads and contains no
+analytics or tracking tools.</p>
 
 <p><a href="#delete-account">How to delete your account and data</a></p>
 
@@ -38,59 +40,101 @@ personal information. To keep the service secure, the app signs in to Google Fir
 
 <h2>2. Your location</h2>
 <p>The app asks for permission to use your location <strong>while the app is open</strong> (never in the
-background). It uses your location only <strong>on your phone</strong> to work out which of our cities you
-are in and show that city's restaurants. Your location is <strong>not uploaded or stored</strong> by us.
-If you refuse, you can still pick a city by hand.</p>
-<p>If you register a restaurant and tap "Use my current location", those coordinates are added to the
-restaurant's listing so customers can find it on the map (see section 4).</p>
-
-<h2>3. Customer accounts (optional)</h2>
-<p>You can create an account to save favourites and your order history. You log in with your
-<strong>email address and a password</strong> or with your <strong>phone number</strong> (Firebase sends
-a one-time SMS code to it). In your account you may add:</p>
+background). It is used in these ways:</p>
 <ul>
-  <li>your name, phone number, city, area and delivery address (used to fill in WhatsApp orders);</li>
+  <li><strong>Showing your city:</strong> your phone works out which of our cities you are in. This happens
+      <strong>only on your phone</strong>; the location is not sent to us. If you refuse, you can still pick a
+      city by hand.</li>
+  <li><strong>Exact delivery location (your choice):</strong> if you tap "Share my exact location" in your
+      cart, your exact position is added to that order. It is <strong>sent and stored with the order</strong>
+      and is seen by the people listed in section 3. You can remove it before you send the order, or just type
+      your address instead.</li>
+  <li><strong>Saved addresses (your choice):</strong> if you save an address together with its exact location,
+      it is kept only on your phone, and is sent only when you use that address for an order.</li>
+  <li><strong>Registering a restaurant:</strong> if you tap "Use my current location", those coordinates are
+      added to the restaurant's listing so customers can find it on the map (section 5).</li>
+</ul>
+
+<h2>3. Orders you send</h2>
+<p>When you send an order, the app opens WhatsApp with the order written for you. The message holds your name,
+phone number, the dishes, your note and, for a delivery, your address and exact location if you shared it.</p>
+<p>If the restaurant uses the app to confirm orders, the app also saves a <strong>copy of the order</strong> in
+our database, so the restaurant can confirm it and you can follow it. This happens with or without an account.
+The copy holds:</p>
+<ul>
+  <li>your name, phone number, delivery address, exact location (only if you shared it) and note;</li>
+  <li>the restaurant, dishes, total, any promo code used, and when it was sent;</li>
+  <li>the order's progress, and the rider who brings it (name, phone number and number plate).</li>
+</ul>
+<p><strong>Who can see it:</strong> you, the restaurant you ordered from, the delivery rider the restaurant
+picks (from when they are picked until the order is delivered) and our administrators. Nobody else can.</p>
+<p>If you cancel the order in the app before the restaurant accepts it, this copy is deleted. Otherwise it is
+kept until you ask us to delete it (section 10).</p>
+
+<h2>4. Customer accounts (optional)</h2>
+<p>You can create an account to save favourites and your order history. You log in with your
+<strong>email address and a password</strong>, with your <strong>phone number</strong> (Firebase sends
+a one-time SMS code to it) or, on Android, with your <strong>Google account</strong> (we receive your name and
+email address). In your account you may add:</p>
+<ul>
+  <li>your name, phone number, city, area and delivery address (used to fill in your orders);</li>
   <li>a profile photo, a short bio and interests (optional);</li>
   <li>your favourite restaurants and riders, and a history of the orders you sent on WhatsApp
       (restaurant, dishes and total).</li>
 </ul>
-<p>Only you can see this information. It is stored in Google Firebase and is never shown to
-restaurants, riders or other users.</p>
-<p>If you give a delivery rider a star rating, the rating is stored with your anonymous or account ID so
-you can change it later. Other users only see the rider's average rating, not who rated.</p>
+<p>Your account information is stored in Google Firebase and other users can't see it. Restaurants and riders
+only get the details you send with an order (section 3).</p>
+<h3>Ratings, reviews and reports</h3>
+<p>You can rate a delivery rider, or a restaurant after an order from it was delivered, and write a short
+review. <strong>Ratings and written reviews are public</strong>. The app shows them without your name, so please
+don't write personal details in a review. They are stored with your anonymous or account ID so you can change
+them later. If you report a rider, only our administrators read the report.</p>
 
-<h2>4. Information restaurants and riders submit</h2>
+<h2>5. Information restaurants and riders submit</h2>
 <table>
   <tr><th>Who</th><th>What is submitted</th><th>Who can see it</th></tr>
   <tr><td>Restaurant owners</td>
       <td>Restaurant name, owner name, phone and WhatsApp number, address, area, city, opening hours,
           delivery details, map location (optional), logo and photos (optional), menu (optional) and the
-          owner's login email. Owners can also send deals and offers for their restaurant.</td>
+          owner's login email. Owners can also send deals and offers and make promo codes for their
+          restaurant.</td>
       <td>Our administrators review it. After approval the restaurant's details are shown publicly
           (not the owner's name or login email). Deals are shown in the News tab only after an
-          administrator approves them.</td></tr>
+          administrator approves them. Promo codes are shown on the menu if the owner chooses that.</td></tr>
   <tr><td>Delivery riders</td>
-      <td>Name, phone and WhatsApp number, city, service areas, vehicle type, working hours, delivery charges
-          and a profile photo (optional).</td>
+      <td>Name, phone and WhatsApp number, city, service areas, vehicle type and number plate, working hours,
+          delivery charges and a profile photo (optional).</td>
       <td>Our administrators review it. A rider is shown publicly <strong>only</strong> after verification
           <strong>and</strong> only if the rider has agreed to show their contact details. Riders can hide,
           pause or delete their profile at any time in the app.</td></tr>
+  <tr><td>Delivery riders: identity check</td>
+      <td>Father's name, CNIC number and address as written on the CNIC, and photos of the CNIC and a selfie
+          (optional).</td>
+      <td><strong>Never public.</strong> Only the rider and our administrators can see it, to check that the
+          rider is a real person.</td></tr>
 </table>
 
-<h2>5. Information stored only on your phone</h2>
-<p>The app keeps some things on your phone and never sends them to us: the city being shown, your recent
-searches, the last order you sent (to remind you about it), your notification settings and the list of
-notifications, which news posts you have already seen, and the IDs of any restaurant or rider registration
-you made from this phone. It also keeps a temporary copy of map data so the app works faster.
-Uninstalling the app, or clearing its data, removes all of this.</p>
+<p><strong>Login protection:</strong> when a wrong password is typed for a restaurant owner's login, we save the
+login email, the time, and which app and login form was used, so the login can be locked after five wrong tries.
+The password itself is never saved. Only our administrators can see the tries; the login page can only check
+whether that email is locked.</p>
 
-<h2>6. Notifications</h2>
+<h2>6. Information stored only on your phone</h2>
+<p>The app keeps some things on your phone: the city being shown, your recent searches, your name, phone number
+and last delivery address (to fill in your next order), your saved addresses, the last order you sent, your
+notification settings and the list of notifications, which news posts you have already seen, and the IDs of any
+restaurant or rider registration you made from this phone. It also keeps a temporary copy of map data so the app
+works faster. We don't receive any of this, except the details you send with an order (section 3). Uninstalling
+the app, or clearing its data, removes all of it.</p>
+
+<h2>7. Notifications</h2>
 <p>If you allow notifications, the app checks for new news and deals in your city, for your rider
-profile's approval, and reminds you about an order you sent on WhatsApp. These checks are done by the app
-itself on your phone; we do not use push-notification IDs or send your information anywhere for them.
+profile's approval and orders you are picked to deliver, for new orders if you are a restaurant owner, and for
+the progress of an order you sent. These checks are done by the app
+itself on your phone; we do not use push-notification IDs or give your information to anyone else for them.
 You can turn each kind off in Settings.</p>
 
-<h2>7. Services we use</h2>
+<h2>8. Services we use</h2>
 <ul>
   <li><strong>Google Firebase</strong> (Firestore database, Authentication, Storage) stores listings,
       accounts, photos and the data described above, and sends the SMS code for phone login. See
@@ -104,41 +148,48 @@ You can turn each kind off in Settings.</p>
       is sent, never your location or personal details; Google sees your phone's IP address. See the
       <a href="https://policies.google.com/privacy">Google privacy policy</a>.</li>
   <li><strong>Phone, WhatsApp, sharing and maps apps</strong> open only when you tap Call, WhatsApp, Send order,
-      Share or Location. Nothing is sent until you send it yourself in that app. Your order list, and any delivery
-      address or note you add, go only into that WhatsApp message to the restaurant you chose.</li>
+      Share or Location. Nothing is sent in those apps until you send it yourself. A copy of an order can also be
+      saved for the restaurant, as explained in section 3.</li>
 </ul>
-<p>We do not sell or share personal information with anyone else, and we do not use it for advertising.</p>
+<p>We do not sell personal information, we do not use it for advertising, and we share it only as described in this
+policy.</p>
 
-<h2>8. Security and retention</h2>
-<p>Data is sent over encrypted connections (HTTPS) and stored in Google Firebase with access rules that let only
-you read your account data and only administrators change listings. Account data is kept until you delete your
-account. Listings are kept while they are active; deleted or rejected submissions are removed by our
+<h2>9. Security and retention</h2>
+<p>Data is sent over encrypted connections (HTTPS) and stored in Google Firebase with access rules that decide
+who can read and change each kind of information, as described above. Our administrators can also open the
+database to run the app and handle requests. Account data is kept until you delete your
+account. Orders, ratings, reviews and reports are kept until they are deleted as described in section 10.
+Listings are kept while they are active; deleted or rejected submissions are removed by our
 administrators.</p>
 
-<h2 id="delete-account">9. Deleting your account and data</h2>
+<h2 id="delete-account">10. Deleting your account and data</h2>
 <div class="box">
 <p><strong>In the app:</strong> open <em>Profile</em>, tap <strong>Delete my account</strong> and confirm.
 This permanently deletes your account login, profile (name, phone, address, photo, bio, interests),
-favourites, order history, the rider ratings you gave and your rider profile. If you have not logged in
+favourites, order history, the rider ratings you gave and your rider profile with its identity details. If you have not logged in
 recently, the app asks you to log in again to finish.</p>
+<p><strong>Not removed by that button:</strong> the copies of orders kept for restaurants (section 3), restaurant
+ratings and reviews, reports about riders, and photos you uploaded for a rider profile. Email us and we delete
+these too.</p>
 <p><strong>Without the app:</strong> email us at <strong><a href="mailto:cityfoodcart@gmail.com">cityfoodcart@gmail.com</a></strong> from the email address of
-your account, or with the phone number of your account, with the subject "Delete my account". We delete the
-same data within 30 days.</p>
+your account, or with the phone number of your account, with the subject "Delete my account". We delete
+all the data above within 30 days. <strong>No account?</strong> Email us the phone number you ordered with and we
+delete those orders.</p>
 </div>
 <ul>
   <li>Riders: open <em>More → My Rider Profile</em> to hide, pause or delete just your rider profile.</li>
   <li>Restaurant owners: contact us to correct or remove your restaurant listing, its menu and deals.</li>
-  <li>Information stored only on your phone (section 5) is removed when you uninstall the app.</li>
+  <li>Information stored only on your phone (section 6) is removed when you uninstall the app.</li>
   <li>You can turn off location and notification permission at any time in your phone's settings.</li>
 </ul>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect information from them.</p>
 
-<h2>11. Changes</h2>
+<h2>12. Changes</h2>
 <p>If this policy changes we will update this page and the effective date above.</p>
 
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>Questions or deletion requests: <strong><a href="mailto:cityfoodcart@gmail.com">cityfoodcart@gmail.com</a></strong></p>
 </body>
 </html>
