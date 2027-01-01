@@ -21,7 +21,7 @@
 <body>
 <header>
   <h1>City Food Cart – Privacy Policy</h1>
-  <p class="muted">Effective date: 29 December 2026</p>
+  <p class="muted">Effective date: 2 January 2027</p>
 </header>
 
 <p>City Food Cart ("the app", "we") is a directory of restaurants, menus, deals and delivery riders in
@@ -29,7 +29,7 @@ cities across Pakistan (Hasilpur, Bahawalpur, Lahore and other cities we add). Y
 rider and contact them yourself by phone call or WhatsApp. You can pick dishes into an order list, which
 the app turns into a WhatsApp message for you to send. Restaurants that use the app also get a copy of your
 order in the app (section 3). The app does <strong>not</strong> take payments, shows no ads and contains no
-analytics or tracking tools.</p>
+analytics or tracking tools. If the app fails, it can send us an error report (section 8).</p>
 
 <p><a href="#delete-account">How to delete your account and data</a></p>
 
@@ -101,7 +101,7 @@ account. Your account can hold:</p>
 <ul>
   <li>your name, phone number, city, area and delivery address (used to fill in your orders);</li>
   <li>a profile photo, a short bio and interests (optional);</li>
-  <li>your favourite restaurants and riders, and a history of the orders you sent on WhatsApp
+  <li>your favourite restaurants, dishes and riders, and a history of the orders you sent on WhatsApp
       (restaurant, dishes and total).</li>
 </ul>
 <p>Your account information is stored in Google Firebase and other users can't see it. Restaurants and riders
@@ -136,6 +136,10 @@ them later. A restaurant can reply to its reviews, and its replies are public to
       <td><strong>Never public.</strong> Only the rider and our administrators can see it, to check that the
           rider is a real person.</td></tr>
 </table>
+
+<p><strong>Delivery history:</strong> when an order a rider brought is marked delivered, we add it to the rider's own list:
+the restaurant's name, the order code, the delivery charge and the time. It holds nothing about the customer. Only that
+rider and our administrators can see it, and it is deleted with the rider's profile.</p>
 
 <p><strong>Login protection:</strong> when a wrong password is typed for a restaurant owner's login, we save the
 login email, the time, and which app and login form was used, so the login can be locked after five wrong tries.
@@ -174,6 +178,10 @@ You can turn each kind off in Settings.</p>
       Share or Location. Nothing is sent in those apps until you send it yourself. A copy of an order can also be
       saved for the restaurant, as explained in section 3.</li>
 </ul>
+<p><strong>Error reports:</strong> when something goes wrong in the code of the app, it saves a report in our database so we can
+fix it: what failed, the app version, the phone's system and model, the time, and your anonymous or account ID. Emails, long
+numbers and links are taken out before it is sent, and a phone sends at most five a day. Only our administrators can read
+the reports; they are removed once the error is solved.</p>
 <p>We do not sell personal information, we do not use it for advertising, and we share it only as described in this
 policy.</p>
 
@@ -190,7 +198,8 @@ administrators.</p>
 <p><strong>In the app:</strong> open <em>Profile</em>, tap <strong>Delete my account</strong> and confirm.
 This permanently deletes your account login, profile (name, phone, address, photo, bio, interests),
 favourites, order history, the copies of your orders kept for restaurants, the ratings and reviews you gave, your
-reward cards, the promo codes you used once, and your rider profile with its identity details and photos. An order no restaurant has accepted yet is cancelled. If a
+reward cards, the promo codes you used once, your error reports, and your rider profile with its identity details, photos and delivery
+history. An order no restaurant has accepted yet is cancelled. If a
 restaurant is still preparing or delivering an order for you, the app asks you to wait until it is delivered. If you have not logged in
 recently, the app asks you to log in again to finish.</p>
 <p><strong>Not removed by that button:</strong> reports you made about riders, and orders you sent without being
